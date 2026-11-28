@@ -1,0 +1,30 @@
+{
+  "n": 1590,
+  "beta": -0.07108445747737394,
+  "r2": 0.2943022052903398,
+  "p_hac": 1.0662334321771968e-09,
+  "ci_boot": [
+    -0.10688062693541261,
+    -0.050332539463626896
+  ],
+  "p_boot": 0.0,
+  "nonover_median_slope": -0.06629917698882454,
+  "nonover_sig_share": 0.55,
+  "r2_oos": 0.052482430551834214,
+  "p_cw": 0.031221967662373062,
+  "n_oos": 1230,
+  "reject": true,
+  "impact": {
+    "mae_mean_gbp": 950377.7174671504,
+    "mae_cape_gbp": 897762.8255267593,
+    "mae_reduction_pct": 0.05536208496198225,
+    "overstatement_when_expensive_mean_gbp": 442073.9961672344,
+    "overstatement_when_expensive_cape_gbp": -262011.3358716268,
+    "latest_date": "2023-06-01",
+    "latest_cape": 29.94,
+    "implied_10y_real": 0.0186025197897888,
+    "hist_avg": 0.06641566027749801,
+    "today_cape": 41.0,
+    "implied_10y_real_today": -0.0037447764998111976
+  }
+}
